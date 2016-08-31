@@ -6,7 +6,7 @@ Question 2 : Create a board, 3 iterations and 5 tasks. Show analytics graph.
 
 Board is as follows:
 
-![](https://drive.google.com/file/d/0B1ZPKLB98Nz2RTdtalBrRWo5bFU/view?usp=sharing)
+![](http://gdurl.com/H19z)
 
 
 Question 3:  Create Wiki page. Create a wiki page for your lab assignment through Github.   
