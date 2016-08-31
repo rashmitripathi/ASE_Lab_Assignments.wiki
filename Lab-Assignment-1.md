@@ -4,7 +4,9 @@ Question 1 : UML Class diagram for the below scenario: Chat application: A user 
 
 Question 2 : Create a board, 3 iterations and 5 tasks. Show analytics graph.
 
-![Board](https://drive.google.com/drive/folders/0B1ZPKLB98Nz2RklwR0lwLWFvUG8)
+![Board](https://drive.google.com/open?id=0B1ZPKLB98Nz2d012bk1nTXdmUU0)
+
+
 
 Question 3:  Create Wiki page. Create a wiki page for your lab assignment through Github.   
 
