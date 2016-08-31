@@ -46,12 +46,12 @@ Created repository ASE_Lab_Assignments remote and then cloned it locally using G
 
 ![](http://gdurl.com/tDZk)
 
-created source and documentation in local github , uploaded the required snapshots and synced it to remote github using SHELL commands. Snapshots are as follows:
+created source and documentation folder in local github repository, uploaded the required snapshots and synced it to remote github using GIT SHELL commands. Snapshots are as follows:
 
 ![](http://gdurl.com/994m)
 
 
-URL: https://github.com/rashmitripathi/ASE_Lab_Assignments/tree/master/Documentation
+URL to see the remote GitHub Snapshots: https://github.com/rashmitripathi/ASE_Lab_Assignments/tree/master/Documentation
 
 ![](http://gdurl.com/8uzn)
 
