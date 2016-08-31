@@ -8,8 +8,28 @@ Board is as follows:
 
 ![](http://gdurl.com/H19z)
 
+There are 3 iterations as shown in pic below:
 
-Question 3:  Create Wiki page. Create a wiki page for your lab assignment through Github.   
+![](http://gdurl.com/n8W4)
+
+Iteration 1 burndown chart:
+
+![](http://gdurl.com/zGRy)
+
+Iteration 2 burndown chart:
+
+![](http://gdurl.com/ekw3)
+
+Iteration 3 burndown chart:
+
+![](http://gdurl.com/DPZ7)
+
+
+Question 3:  Create Wiki page. Create a wiki page for your lab assignment through Github.  
+
+I have created wiki links for all assignments as shown in snapshot below:
+
+![](http://gdurl.com/XJMB) 
 
 Question 4:  Create GitHub Account. Create a repository in remote Github. Clone it to local machine.  
 Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github. 
