@@ -38,3 +38,22 @@ I have created wiki links for all assignments as shown in snapshot below:
 
 Question 4:  Create GitHub Account. Create a repository in remote Github. Clone it to local machine.  
 Create 2 (Source and Documentation) directories in local github. Put the screenshots of class diagram and analytics graph under documentation directory in the local windows Github and sync it to remote Github. 
+
+
+Created repository ASE_Lab_Assignments remote and then cloned it locally using GitHub Desktop.
+
+![](http://gdurl.com/IvwE)
+
+![](http://gdurl.com/tDZk)
+
+created source and documentation in local github , uploaded the required snapshots and synced it to remote github using SHELL commands. Snapshots are as follows:
+
+![](http://gdurl.com/994m)
+
+![](http://gdurl.com/994m)
+
+
+
+
+
+
