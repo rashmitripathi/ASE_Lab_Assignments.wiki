@@ -12,3 +12,7 @@ Code Quality: Check the quality of your code using JavaScript Code Quality Tool 
 
 
 WireFrames are below for all the above pages:
+
+Login Page:
+
+[Login Page](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherLogin.jpg)
