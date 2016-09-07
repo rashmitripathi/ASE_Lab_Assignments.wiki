@@ -19,4 +19,4 @@ WireFrames are below for all the above pages:
 [Login Page](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherLogin.jpg)
 
 register page:
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherRegister.jpg)
+![Register Page](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherRegister.jpg)
