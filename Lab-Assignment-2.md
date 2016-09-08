@@ -13,13 +13,17 @@ Code Quality: Check the quality of your code using JavaScript Code Quality Tool 
 
 WireFrames are below for all the above pages:
 
+Welcome Page:
 
-![Welcome Page](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherWelcomePage.png)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherWelcomePage.png)
 
-[Login Page](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherLogin.jpg)
+login Page:
+
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherLogin.jpg)
 
 register page:
-[RegisterPage](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherRegister.jpg)
+
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherRegister.jpg)
 
 
 Project SOurce is available at 👍 
