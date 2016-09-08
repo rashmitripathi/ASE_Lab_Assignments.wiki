@@ -25,6 +25,10 @@ register page:
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherRegister.jpg)
 
+home Page:
+
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab2/Documentation/wireframes/TravelWeatherHomePage.png)
+
 
 Project SOurce is available at 👍 
 
