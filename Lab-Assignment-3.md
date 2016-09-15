@@ -2,7 +2,7 @@
 
 Screenshot1:
 
-![home page](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab3/documentation/homepage.jpg)
+![Login page](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab3/documentation/loginpage.jpg)
 
 ![Social Login](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab3/documentation/socialLoginpage.jpg)
 
