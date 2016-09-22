@@ -5,7 +5,7 @@ https://docs.google.com/spreadsheets/d/1-osa22tMVyigo4Sya5HMBY0D3l_Kks9fLtXokPWQ
 
 
 
-This application will use Google Books API . We will list the title,author,rating and price of the books based upon the word entered by the user.
+This application will use ### **Google Books API** . We will list the title,author,rating and price of the books based upon the word entered by the user. Also we can logout from the application.
 
 
 The following are the snapshots:
@@ -15,14 +15,19 @@ We can login using normal login or facebook login.
 For normal login username and password are [admin@gmail.com, admin]
 
 
-Before:
+Login Page:
 
-After social login:
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab4/documentation/1.jpg)
 
 
+Login Page After social login:
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab4/documentation/facebooklogin.jpg)
 
-Before querying for books:
+Before querying for books (Home Page):
+
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab4/documentation/beforesearch.JPG)
 
 
 after querying for books:
 
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab4/documentation/aftersearch.JPG)
