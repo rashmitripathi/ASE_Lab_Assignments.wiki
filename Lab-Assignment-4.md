@@ -20,16 +20,22 @@ Login Page:
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab4/documentation/1.jpg)
 
 
+
+
 Login Page After social login:
 
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab4/documentation/facebooklogin.jpg)
 
 
+
+
 Before querying for books (Home Page):
 
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab4/documentation/beforesearch.JPG)
+
+
 
 
 after querying for books:
