@@ -1,11 +1,11 @@
 
-1.
-Create a basic login with 2 buttons “Login” and “Register”
-•
-On clicking “Login” button, user should be navigated to “Home” page
-•
-On clicking “Register” button, user should be navigated to 
-“Registration” page
+**1.**
+**Create a basic login with 2 buttons “Login” and “Register”**
+**•**
+**On clicking “Login” button, user should be navigated to “Home” page**
+**•**
+**On clicking “Register” button, user should be navigated to **
+**“Registration” page**
 
 The following are the snapshots. When user click on login , then user get logged in via localStorage.
  The registration data is saved in localStorage.
@@ -16,7 +16,10 @@ Browser 👍
 
 ![Registeration Page in browser](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/registerationPageBefore.JPG)
 
+
+
 ![Registeration Page after in browser](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/registerPageAfter.JPG)
+
 
 
 In mobile:
@@ -25,13 +28,13 @@ In mobile:
 ![Login Page in mobile](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/loginMobile.JPG)
 
 
-![Registeration Page before in mobile](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/registerPagemobile2.JPG)
+
 
 ![Registeration Page after in mobile](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/registerpagemobile.JPG)
 
 
 
-2.Home page should have a Mashup using at least Two Web Services
+**2.Home page should have a Mashup using at least Two Web Services**
 
 In lab 3 I have used alchemy API and NYTimes API. Here I am using EventFul REST API  to get the events by location and then using google map to map on it. Further we will use gps location in our project as well.
 
@@ -47,10 +50,14 @@ In browser:
 ![home Page on Loading](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/homePage.JPG)
 
 
+
 ![Home page marked up after search](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/homePageMarkers.JPG)
 
 
+
+
 ![Home Page markers data popuated from rest API](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/markersData.JPG)
+
 
 
 In mobile:
@@ -58,7 +65,9 @@ In mobile:
 ![home Page on Loading](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/beforeHomePagemobile1.JPG)
 
 
+
 ![Home page marked up after search](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/mobileHomeageAfterSearch.JPG)
+
 
 
 ![Home Page markers data popuated from rest API](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/homePageAfterMarkupMobile.JPG)
