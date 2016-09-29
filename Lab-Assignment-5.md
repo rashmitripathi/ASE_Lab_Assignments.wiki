@@ -79,10 +79,10 @@ In mobile:
 
 Wireframes designed are below for each page:
 
-![Login Page wireframe](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/loginwireframe.JPG)
+![Login Page wireframe](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/loginwireframe.jpg)
 
 
-![register Page wireframe](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/registerwireframe.JPG)
+![register Page wireframe](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/registerwireframe.jpg)
 
 
 ![Home page wireFrame](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/homePagewireframe.jpg)
