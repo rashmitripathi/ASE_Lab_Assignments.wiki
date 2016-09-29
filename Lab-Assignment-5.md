@@ -85,7 +85,7 @@ Wireframes designed are below for each page:
 ![register Page wireframe](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/registerwireframe.JPG)
 
 
-![Home page wireFrame](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/homePagewireframe.JPG)
+![Home page wireFrame](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab5/documentation/homePagewireframe.jpg)
 
 
 
