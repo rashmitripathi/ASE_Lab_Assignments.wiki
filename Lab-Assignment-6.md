@@ -8,7 +8,7 @@
 Snapshots are as follows:
 
 
-1. Welcome Screen
+## 1. Welcome Screen
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab6/documentation/WelcomeScreen.png)
 
@@ -38,9 +38,9 @@ Snapshots are as follows:
 
 ## 7. After clicking Create Account, Home Page with google map and user image as marker
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab6/documentation/afterCamera.png)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab6/documentation/afterGalleryAddress.png)
 
 ## 8. Home Page showing user current address
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab6/documentation/afterCameraWithAdress.png)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab6/documentation/AfterGalleryWithAddress.png)
 
