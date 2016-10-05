@@ -8,7 +8,7 @@
 Snapshots are as follows:
 
 
-## 1. Welcome Screen
+1. Welcome Screen
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab6/documentation/WelcomeScreen.png)
 
