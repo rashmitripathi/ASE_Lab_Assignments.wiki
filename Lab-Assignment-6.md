@@ -46,10 +46,10 @@ Snapshots are as follows:
 
 ## **References:**
 
-http://hmkcode.com/android-designing-a-login-screen-sign-in-sign-up-screens/
-http://sourcey.com/beautiful-android-login-and-signup-screens-with-material-design/
-http://www.theappguruz.com/blog/android-take-photo-camera-gallery-code-sample
-https://developers.google.com/maps/documentation/android-api/start
-http://stackoverflow.com/questions/3528735/failed-binder-transaction-when-putting-an-bitmap-dynamically-in-a-widget
+* http://hmkcode.com/android-designing-a-login-screen-sign-in-sign-up-screens/
+* http://sourcey.com/beautiful-android-login-and-signup-screens-with-material-design/
+* http://www.theappguruz.com/blog/android-take-photo-camera-gallery-code-sample
+* https://developers.google.com/maps/documentation/android-api/start
+* http://stackoverflow.com/questions/3528735/failed-binder-transaction-when-putting-an-bitmap-dynamically-in-a-widget
 
-CLASS TUTORIAL
+* CLASS TUTORIAL
