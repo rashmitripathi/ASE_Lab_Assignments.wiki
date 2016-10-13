@@ -19,7 +19,9 @@ Login Page:
 
 Oauth Page screenshot:
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/facebookLogin.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/facebookLogin.JPG)
+
+
 
 3.GeoLocation : On home page the user location is shown.
 
