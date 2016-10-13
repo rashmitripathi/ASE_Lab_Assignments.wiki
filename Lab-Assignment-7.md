@@ -8,14 +8,14 @@ As part of this project I have added three cordova plugins as mentioned below:
 
 Splash Screen snapshot:
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/splashScreen.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/splashScreen.JPG)
 
 
 2.Oauth : I have used facebook login for the same.
 
 Login Page:
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/loginScreen.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/loginScreen.JPG)
 
 Oauth Page screenshot:
 
@@ -26,7 +26,7 @@ Oauth Page screenshot:
 3.GeoLocation : On home page the user location is shown.
 
 Home Page on loading snapshot:
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/homePageMobileWithGeo.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/homePageMobileWithGeo.JPG)
 
 
 
@@ -37,17 +37,17 @@ Login Page:
 
 Staring YSlow Tool:
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/performanceTesting.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/performanceTesting.JPG)
 
 
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/perofrmaceForLoginPage.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/perofrmaceForLoginPage.JPG)
 
 
 
 Home Page:
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/performanceHomePage.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/performanceHomePage.JPG)
 
 
 
