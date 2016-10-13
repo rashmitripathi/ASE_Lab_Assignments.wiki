@@ -26,10 +26,13 @@ Oauth Page screenshot:
 3.GeoLocation : On home page the user location is shown.
 
 Home Page on loading snapshot:
+
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/homePageMobileWithGeo.JPG)
 
 
+Home Page in browser:
 
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab7/documentation/homePage.JPG)
 
 ###  Use Yslow to analyse the performance of all your htmls 
 
