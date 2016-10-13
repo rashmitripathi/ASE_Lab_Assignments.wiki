@@ -27,4 +27,11 @@ Home Page on loading snapshot:
 I have deployed application to android phone and the results has been successful.
 
 
+Refrences:
 
+https://www.sitepoint.com/how-to-integrate-facebook-login-into-a-cordova-based-app/
+http://ngcordova.com/docs/plugins/facebook/
+https://github.com/nraboy/ng-cordova-oauth
+https://github.com/nraboy/ng-cordova-oauth
+http://blog.ionic.io/oauth-ionic-ngcordova/
+https://www.tutorialspoint.com/cordova/cordova_splash_screen.htm
