@@ -35,3 +35,4 @@ https://github.com/nraboy/ng-cordova-oauth
 https://github.com/nraboy/ng-cordova-oauth
 http://blog.ionic.io/oauth-ionic-ngcordova/
 https://www.tutorialspoint.com/cordova/cordova_splash_screen.htm
+http://ngcordova.com/docs/plugins/geolocation/
