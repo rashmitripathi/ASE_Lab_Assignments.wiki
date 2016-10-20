@@ -1,6 +1,4 @@
-ASE_Lab_Assignments
-
-1. Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
+# 1. Implement a web server proxy (related to your own project) to integrate data from at least two Rest services.
 
 As part of this project I have created two REST API.
 
@@ -32,7 +30,7 @@ Index.html file containing call to both REST APIs:
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab8/documentation/Calling%20two%20rest%20API%20from%20index%20file.JPG)
 
-2. Write at least two suitable Junit Test cases for the classes created.
+# 2. Write at least two suitable Junit Test cases for the classes created.
 
 First test case testing GetBooksService:
 
