@@ -36,7 +36,9 @@ UI homepage after:
 References:
 
 Class tutorial
+
 http://www.sebastianseilund.com/nodejs-async-in-practice
+
 http://stackoverflow.com/questions/28269973/node-js-error-cannot-find-module-request
 
 
