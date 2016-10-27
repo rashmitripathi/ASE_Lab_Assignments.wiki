@@ -27,7 +27,7 @@ Snapshot in code:
 
 UI homepage before:
 
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab9/documentation/homePage.JPG)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab9/documentation/homePage.jpg)
 
 UI homepage after:
 
