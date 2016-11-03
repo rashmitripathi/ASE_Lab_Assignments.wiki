@@ -44,7 +44,7 @@ user need to click on edit button to update values in DB.Before update page
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/beforeUpdating.JPG)
 
 Mongo DB after update
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/mongoDBAfterUpdate.JPG)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/dbUpdateSnapshot.JPG)
 
 after update UI:
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/afterUpdatingFirstbookAuthor.JPG)
@@ -57,8 +57,10 @@ user need to click on delete button to delete any row of book.
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/beforeDeleting.JPG)
 
+before deleting home page:
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/adminHomePage.JPG)
 
-after clicking on delete:
+after clicking on delete for book'Close to the machine' UI:
 
 ![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/afterClickingonDelete.JPG)
 
