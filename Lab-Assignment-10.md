@@ -5,7 +5,7 @@ Created CRUD Service in mongo.js file.
 [Source Code](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/source/MongoDBCRUDUsingNodejs/mongo.js)
 
 Screenshot:
-![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/CRUDOperations.jpg)
+![](https://github.com/rashmitripathi/ASE_Lab_Assignments/blob/master/Lab10/documentation/CRUDOperations.JPG)
 
 # 2.	Use this REST services and create Web Application which should have following features:
 
